@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Unit test / coverage reports
+htmlcov/
+tox/
+coverage
+cache
+
+# Jupyter Notebook checkpoints
+ipynb_checkpoints/
+
+# IDE-specific files
+vscode/
+idea/
+*.sublime-*
+
+# Logs and temporary files
+*.log
+*.tmp
