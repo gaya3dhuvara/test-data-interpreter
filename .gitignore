@@ -25,6 +25,7 @@ ipynb_checkpoints/
 
 # IDE-specific files
 vscode/
+.vscode/
 idea/
 *.sublime-*
 
