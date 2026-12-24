@@ -1,0 +1,5 @@
+DB_USER = "regression_updater"
+DB_PASSWORD = "regression_pwd"
+DB_HOST = "localhost"
+DB_PORT = "3306"
+DB_NAME = "testdb"
